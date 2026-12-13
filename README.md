@@ -4,7 +4,7 @@
 [![WordPress Tested Up To](https://img.shields.io/wordpress/plugin/tested/kindsoftua-client-lock-clean-ui?color=2271b1)](https://wordpress.org/plugins/kindsoftua-client-lock-clean-ui/)
 [![PHP Version](https://img.shields.io/badge/PHP-7.4%2B-777bb4)](https://wordpress.org/plugins/kindsoftua-client-lock-clean-ui/)
 [![License](https://img.shields.io/badge/License-GPLv2%2B-green.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
-[![Built by KindSoftUA](https://img.shields.io/badge/Built%20by-KindSoftUA-0a66c2)](https://kindsoftua.com/)
+
 
 **Lock down critical WordPress settings and declutter the admin dashboard for clients.**  
 Engineered by **[KindSoftUA](https://kindsoftua.com/)** for digital agencies, design studios, and WordPress developers.
